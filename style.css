@@ -1,0 +1,121 @@
+/*Float Style*/
+/*h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color:red
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    overflow: hidden; 
+}
+
+.card {
+    float: left;
+    width: 23%;
+    margin: 1%;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 48%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+    }
+}*/
+
+/*Flex box*/
+/*h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(0, 68, 255)
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+}
+
+.card {
+    flex: 0 0 23%; 
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .card {
+        flex: 0 0 48%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        flex: 0 0 100%;
+    }
+}*/
+
+/*Grid*/
+/*h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(255, 255, 0)
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}*/
+
+/*
+Float:
+    1- Wrap text around element
+    2- Harder to manage and not used nowadays 
+    3- Best for float based layouts
+
+Flex-Box:
+    1- 1D layout i.e row/col
+    2- Easy to use and vey popular
+    3- Best for linear layouts like menu/cards
+
+Grid:
+    1- 2D layouts i.e row+col
+    2- Easy to use and used for modern responsive designs
+    3- Best for Complex and responsive dashboards
+*/
